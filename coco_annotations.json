@@ -1220,6 +1220,12 @@
       "file_name": "75.png",
       "width": 1920,
       "height": 1080
+    },
+    {
+      "id": 247,
+      "file_name": "gift_operator_200.png",
+      "width": 1920,
+      "height": 1080
     }
   ],
   "annotations": [
@@ -5277,6 +5283,19 @@
       ],
       "area": 624,
       "iscrowd": 0
+    },
+    {
+      "id": 321,
+      "image_id": 247,
+      "category_id": 298,
+      "bbox": [
+        1496,
+        647,
+        23,
+        26
+      ],
+      "area": 598,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -6763,6 +6782,11 @@
     {
       "id": 297,
       "name": "photo_target_checked",
+      "supercategory": ""
+    },
+    {
+      "id": 298,
+      "name": "to_give_gift2",
       "supercategory": ""
     }
   ]
