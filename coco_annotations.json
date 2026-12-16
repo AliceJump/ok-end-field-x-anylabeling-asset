@@ -1244,6 +1244,12 @@
       "file_name": "monitor_list_right.png",
       "width": 1920,
       "height": 1080
+    },
+    {
+      "id": 251,
+      "file_name": "farm_empty_slot.png",
+      "width": 1920,
+      "height": 1080
     }
   ],
   "annotations": [
@@ -5353,6 +5359,19 @@
       ],
       "area": 9000,
       "iscrowd": 0
+    },
+    {
+      "id": 325,
+      "image_id": 251,
+      "category_id": 302,
+      "bbox": [
+        1428,
+        404,
+        80,
+        80
+      ],
+      "area": 6400,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -6859,6 +6878,11 @@
     {
       "id": 301,
       "name": "monitor_action_go",
+      "supercategory": ""
+    },
+    {
+      "id": 302,
+      "name": "farm_empty_slot",
       "supercategory": ""
     }
   ]
