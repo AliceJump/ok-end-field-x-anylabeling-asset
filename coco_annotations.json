@@ -1250,6 +1250,12 @@
       "file_name": "farm_empty_slot.png",
       "width": 1920,
       "height": 1080
+    },
+    {
+      "id": 252,
+      "file_name": "ranch_empty.png",
+      "width": 1920,
+      "height": 1080
     }
   ],
   "annotations": [
@@ -5372,6 +5378,19 @@
       ],
       "area": 6400,
       "iscrowd": 0
+    },
+    {
+      "id": 326,
+      "image_id": 252,
+      "category_id": 303,
+      "bbox": [
+        1533,
+        321,
+        36,
+        36
+      ],
+      "area": 1296,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -6883,6 +6902,11 @@
     {
       "id": 302,
       "name": "farm_empty_slot",
+      "supercategory": ""
+    },
+    {
+      "id": 303,
+      "name": "ranch_empty",
       "supercategory": ""
     }
   ]
