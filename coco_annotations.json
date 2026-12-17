@@ -5391,6 +5391,19 @@
       ],
       "area": 1296,
       "iscrowd": 0
+    },
+    {
+      "id": 327,
+      "image_id": 151,
+      "category_id": 304,
+      "bbox": [
+        1634,
+        193,
+        36,
+        36
+      ],
+      "area": 1296,
+      "iscrowd": 0
     }
   ],
   "categories": [
@@ -6907,6 +6920,11 @@
     {
       "id": 303,
       "name": "ranch_empty",
+      "supercategory": ""
+    },
+    {
+      "id": 304,
+      "name": "close_white",
       "supercategory": ""
     }
   ]
