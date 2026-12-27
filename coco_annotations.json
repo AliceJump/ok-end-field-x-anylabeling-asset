@@ -1262,6 +1262,12 @@
       "file_name": "intl_battle_lv.png",
       "width": 1920,
       "height": 1080
+    },
+    {
+      "id": 254,
+      "file_name": "76.png",
+      "width": 1920,
+      "height": 1080
     }
   ],
   "annotations": [
@@ -4463,6 +4469,19 @@
       "iscrowd": 0
     },
     {
+      "id": 235,
+      "image_id": 254,
+      "category_id": 306,
+      "bbox": [
+        1778,
+        761,
+        28,
+        28
+      ],
+      "area": 784,
+      "iscrowd": 0
+    },
+    {
       "id": 240,
       "image_id": 140,
       "category_id": 48,
@@ -6949,6 +6968,11 @@
     {
       "id": 305,
       "name": "battle_lv_intl",
+      "supercategory": ""
+    },
+    {
+      "id": 306,
+      "name": "cloud_start_game",
       "supercategory": ""
     }
   ]
