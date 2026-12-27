@@ -5,6 +5,8 @@ arclight_contact
 ardelia_contact
 assist_friend
 avywenna_contact
+battle_claim_checked
+battle_cost_x2
 battle_icon_endministrator_male
 battle_icon_purrchena
 bluesteel_ore
