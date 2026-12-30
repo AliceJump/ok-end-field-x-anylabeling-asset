@@ -82,6 +82,7 @@ matrix_quick_add
 max_icon
 minerals_icon
 monthly_card
+monthly_card3
 one_click_claim
 one_task_to_map
 operator_liaison_station
